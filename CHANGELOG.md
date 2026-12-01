@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- Removed the country list from the ChatGPT data in `plugin.json`. Set the countries in the OpenAI dashboard.
+
 ## 0.1.4
 
 - Added release notes for the ChatGPT listing in `plugin.json`. OpenAI needs them for review.
