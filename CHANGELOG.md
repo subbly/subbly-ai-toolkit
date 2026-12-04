@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6
+
+- The Claude plugin now shows as "Subbly Ecommerce Toolkit". The plugin ID stays `subbly`.
+
 ## 0.1.5
 
 - Removed the country list from the ChatGPT data in `plugin.json`. Set the countries in the OpenAI dashboard.
