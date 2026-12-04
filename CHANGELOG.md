@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.8
+
+- The Claude listing links to https://www.subbly.co as the plugin homepage. The docs link moves to `documentationUrl`.
+- Added `supportUrl` and `termsOfServiceUrl` to the Claude manifest.
+
 ## 0.1.7
 
 - The description now presents Subbly as an ecommerce platform, not only a subscription platform. Subscriptions stay in the list of what you can manage.
