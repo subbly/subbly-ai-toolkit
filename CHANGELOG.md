@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.7
+
+- The description now presents Subbly as an ecommerce platform, not only a subscription platform. Subscriptions stay in the list of what you can manage.
+- The ChatGPT short description is now "Run your ecommerce store".
+- Added the `d2c` keyword.
+
 ## 0.1.6
 
 - The Claude plugin now shows as "Subbly Ecommerce Toolkit". The plugin ID stays `subbly`.

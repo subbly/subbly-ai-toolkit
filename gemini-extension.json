@@ -1,7 +1,7 @@
 {
   "name": "subbly",
-  "version": "0.1.6",
-  "description": "Connect your AI assistant to Subbly, the subscription commerce platform. Manage products, bundles, subscriptions, customers, orders, coupons and webhooks in your store, and build custom storefronts with the Subbly SDK and cart widget.",
+  "version": "0.1.7",
+  "description": "Connect your AI assistant to Subbly, the ecommerce platform. Manage products, bundles, subscriptions, customers, orders, coupons and webhooks in your store, and build custom storefronts with the Subbly SDK and cart widget.",
   "mcpServers": {
     "subbly": {
       "httpUrl": "https://mcp.subbly.dev/mcp",

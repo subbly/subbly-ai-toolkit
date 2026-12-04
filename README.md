@@ -1,6 +1,6 @@
 # Subbly AI Toolkit
 
-Connect your AI assistant to [Subbly](https://www.subbly.co), the subscription commerce platform.
+Connect your AI assistant to [Subbly](https://www.subbly.co), the ecommerce platform for one-time purchases and subscriptions.
 
 The plugin gives the assistant two things:
 
